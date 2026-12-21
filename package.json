@@ -37,7 +37,7 @@
   "description": "A simple and efficient desktop client for WhatsApp.",
   "devDependencies": {
     "electron-builder": "latest",
-    "electron": "45.7.0"
+    "electron": "45.8.2"
   },
   "dependencies": {
     "electron-context-menu": "5.1.0"
